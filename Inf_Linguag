@@ -1,0 +1,17 @@
+Info_Linguag.
+
+<<1️⃣ SELECT, WHERE
+↳ O básico. Se não domina isso, não avança.
+
+2️⃣ GROUP BY e HAVING
+↳ Agrupar e filtrar agregações. Aparece em toda análise.
+
+3️⃣ JOINs (INNER, LEFT, RIGHT, FULL)
+↳ Conectar tabelas. Sem isso você trabalha com metade da informação.
+
+4️⃣ CASE WHEN
+↳ Criar lógica dentro da query. É o "se/então" do SQL.
+
+5️⃣ Window Functions (ROW_NUMBER, RANK, LAG, LEAD)
+↳ O nível que separa júnior de pleno. Aprenda isso e você resolve 80% dos cases de entrevista.
+>>
